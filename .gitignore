@@ -147,6 +147,9 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# Scraper output (generated JSON and downloaded documents)
+neolife_scraper/output/
+
 # Environments
 .env
 .envrc

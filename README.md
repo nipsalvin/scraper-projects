@@ -33,6 +33,7 @@ Python 3.10+ recommended.
 |--------|--------|-----|
 | `e-commerce_scraper` | [livebetterwithbetty.com](https://livebetterwithbetty.com/) shop | `python e-commerce_scraper/main.py` |
 | `cbk-rate_scraper` | [cbk.go.ke](https://www.cbk.go.ke/) rates | `python cbk-rate_scraper/main.py` |
+| `neolife_scraper` | [shopneolife.com A–Z](https://shopneolife.com/www/shop/atoz) products (Kenya), descriptions and PDFs | `cd neolife_scraper && python main.py` |
 
 Activate the venv first, then run any scraper’s `main.py` from the repo root.
 
